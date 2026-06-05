@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le Chat Bot</title>
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link
+        href="https://googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Montserrat:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="chat.css">
+</head>
+
+<body>
+
+    <div class="chat-container">
+        <div class="chat-header">
+            <h2>Le Bot Courtois</h2>
+            <p style="color: rgba(255, 255, 255, 0.836);">Bonjour! Comment puis-je vous aider ?</p>
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                <p class="message-text">Bonjour! Bienvenue. Comment allez-vous aujourd'hui ?</p>
+                <span class="message-time">12:00</span>
+            </div>
+        </div>
+
+        <form class="chat-input-area" id="chatForm">
+            <input type="text" id="userInput" placeholder="Écrire un message..." autocomplete="off" required>
+            <button type="submit" id="sendBtn">
+                <span>Envoyer</span>
+            </button>
+        </form>
+    </div>
+    <div class="bot-commands">
+        <h3>Commandes 🤖</h3>
+        <p>Bonjour</p>
+        <p>croissant</p>
+        <p>espresso</p>
+        <p>dance</p>
+        <p>baguette</p>
+        <p>merci</p>
+        <p>Au revoir</p>
+    </div>
+
+    <script src="chat.js"></script>
+</body>
+
+</html>
